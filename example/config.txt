@@ -1,0 +1,5 @@
+Prefix plugins/SynPDClassify/example
+Plugin SynProteinFilter inputfile parameters.total.txt    outputfile total.csv
+Plugin SynProteinFilter inputfile parameters.ps129.txt    outputfile phospho.csv
+Plugin SynPhosphoRatio  inputfile parameters.ratio.txt    outputfile ps129_ratio.tsv
+Plugin SynAssayQuantify inputfile parameters.assay.txt    outputfile assay.tsv

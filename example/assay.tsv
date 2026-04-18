@@ -1,0 +1,7 @@
+sample	detected	concentration	units	matrix	qc_flag
+PD_001	1	1842.0	pg/mL	CSF	PASS
+PD_002	1	2110.0	pg/mL	CSF	PASS
+PD_003	1	1975.0	pg/mL	CSF	PASS
+CTRL_001	1	720.0	pg/mL	CSF	PASS
+CTRL_002	1	910.0	pg/mL	CSF	PASS
+CTRL_003	1	72.0	pg/mL	CSF	BELOW_LOQ
